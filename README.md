@@ -113,6 +113,6 @@ A multi-model classification project predicting whether a Titanic passenger **su
 
 ## 👤 Author
 
-**Tobi** — Junior Developer & Data Science Student  
+**Tobi** — Junior Developer & Data Scientist   
 📍 Nigeria | 🎓 Bincom Academy & DSN ML Program  
 🔗 [GitHub: Oluwatobi-abu](https://github.com/Oluwatobi-abu)
